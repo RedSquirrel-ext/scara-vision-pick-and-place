@@ -1,0 +1,34 @@
+# PSoC Creator generated / per-user files
+Generated_Source/
+codegentemp/
+CortexM0/
+CortexM3/
+Export/
+*.cyfit
+*.rpt
+*.svd
+*.cycdx
+*_timing.html
+*.log
+*.cyprj.*
+*.cywrk.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# YOLO models and outputs
+*.pt
+*.onnx
+*_ncnn_model/
+runs/
+*.avi
+*.mp4
+# Flight logs (contain GPS coordinates)
+*.tlog
+*.rlog
+*.bin
+# Local tool config
+.codex/
+.vscode/
