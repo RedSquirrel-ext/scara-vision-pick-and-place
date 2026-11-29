@@ -12,7 +12,7 @@ This was my final project for ASU EGR 455 (Robotics), Fall 2025. I did it solo, 
 | Pick-and-place cycle time | ~45 s |
 | Workspace seen by camera | 22.0 × 14.7 cm at 640 × 480 |
 
-<!-- TODO: add docs/img/setup.jpg and a short demo GIF -->
+<img src="Image/IMG for SCARA project.jpeg" alt="SCARA" width="400">
 
 ## How it works
 
@@ -62,7 +62,10 @@ Edit the camera index (`cv2.VideoCapture(1)`) and the serial port (`COM3`) at th
 
 ## Lessons learned
 
-- [Mike to fill in: e.g. calibration, servo backlash, what you'd change next (checkerboard camera calibration, closed-loop correction)]
+- Camera calibration and alignment: Camera positioning and calibration are critical for accurately identifying object locations and translating image coordinates into the SCARA robot's coordinate system.
+- Mechanical precision: Small inaccuracies in the arm, joints, mounting points, or end effector can accumulate and negatively affect pick-and-place accuracy. 
+- Integration challenges: Integrating the camera, robot, controller, and software requires ensuring that all subsystems communicate correctly and operate together reliably.
+- Lighting and image processing: Consistent lighting and proper image-processing techniques are important for reliably detecting objects and determining their position and orientation.
 
 ## License
 
